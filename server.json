@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "de.deutschland/news",
+  "title": "deutschland.de",
+  "description": "Articles and news about Germany from deutschland.de.",
+  "websiteUrl": "https://www.deutschland.de",
+  "version": "1.0.0",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://www.deutschland.de/mcp" }
+  ]
+}
