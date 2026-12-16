@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "de.deutschland/news",
+  "name": "de.deutschland/search",
   "title": "deutschland.de",
   "description": "Articles and news about Germany from deutschland.de.",
   "websiteUrl": "https://www.deutschland.de",
