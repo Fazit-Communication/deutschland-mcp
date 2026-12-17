@@ -1,11 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "de.deutschland/mcp",
+  "name": "de.deutschland/search",
   "title": "deutschland.de",
-  "description": "Articles and news about Germany from deutschland.de.",
-  "websiteUrl": "https://www.deutschland.de",
+  "description": "Articles of deutschland.de and Tatsachen über Deutschland about Germany, in 10 languages",
   "version": "1.0.0",
+  "websiteUrl": "https://www.deutschland.de",
   "remotes": [
-    { "type": "streamable-http", "url": "https://www.deutschland.de/mcp" }
+    {
+      "type": "streamable-http",
+      "url": "https://www.deutschland.de/mcp"
+    }
   ]
 }
